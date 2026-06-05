@@ -1,0 +1,28 @@
+.location-container{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-left:20px;
+}
+
+.location-container button{
+    background:#ff9900;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.location-container button:hover{
+    background:#e68a00;
+}
+
+#locationText{
+    color:white;
+    font-size:14px;
+    max-width:150px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+}
